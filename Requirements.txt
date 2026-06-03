@@ -1,0 +1,4 @@
+requests
+phonenumbers
+->python 3.8+
+-> internet connection
